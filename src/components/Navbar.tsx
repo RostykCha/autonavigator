@@ -17,9 +17,28 @@ export default function Navbar() {
     <nav className="sticky top-0 z-50 backdrop-blur-md bg-bg/80 border-b border-border">
       <div className="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between">
         <div className="flex items-center gap-6">
-          <span className="font-semibold text-text text-base tracking-tight">
-            AutoNavigator<span className="text-text-muted">.ai</span>
-          </span>
+          <button
+            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+            className="flex items-center gap-2 cursor-pointer"
+          >
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M16 3L4 26l12-5.5L28 26 16 3z" fill="url(#nav-o)" fillOpacity="0.15" stroke="url(#nav-o)" strokeWidth="1.5" strokeLinejoin="round"/>
+              <path d="M16 10l6 12-6-3-6 3 6-12z" fill="url(#nav-i)"/>
+              <defs>
+                <linearGradient id="nav-o" x1="4" y1="3" x2="28" y2="26" gradientUnits="userSpaceOnUse">
+                  <stop stopColor="#00d4ff"/>
+                  <stop offset="1" stopColor="#00ff88"/>
+                </linearGradient>
+                <linearGradient id="nav-i" x1="10" y1="10" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                  <stop stopColor="#00d4ff"/>
+                  <stop offset="1" stopColor="#00ff88"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <span className="font-semibold text-text text-base tracking-tight">
+              AutoNavigator<span className="text-text-muted">.ai</span>
+            </span>
+          </button>
           <div className="hidden sm:flex items-center gap-5">
             {NAV_LINKS.map((link) => (
               <a
