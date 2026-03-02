@@ -1,4 +1,4 @@
-const DOMAIN_LINK = "https://dan.com/buy-domain/autonavigator.ai";
+const DOMAIN_LINK = "https://porkbun.com/checkout/search?q=autonavigator.ai";
 
 export default function DomainInfoSection() {
   return (
@@ -39,7 +39,7 @@ export default function DomainInfoSection() {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center h-12 px-8 text-base font-medium rounded-full bg-text text-bg hover:bg-text/90 transition-colors"
           >
-            Make an Offer on Dan.com
+            Make an Offer on Porkbun
           </a>
         </div>
       </div>

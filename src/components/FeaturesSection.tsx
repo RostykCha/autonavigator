@@ -1,42 +1,33 @@
-const DOMAIN_LINK = "https://dan.com/buy-domain/autonavigator.ai";
-
 const features = [
-  {
-    title: "Your brand,\ndelivered.",
-    description:
-      "A premium .ai domain that conveys trust, innovation, and authority in the autonomous space.",
-    span: "col-span-1 row-span-1",
-    large: true,
-  },
   {
     title: "Self-Driving Tech",
     description:
-      "Perfect for autonomous vehicle companies building the next generation of self-driving systems.",
-    link: true,
+      "Launch your autonomous vehicle company with a name customers and investors remember. AutoNavigator.ai says exactly what you do.",
   },
   {
     title: "AI Navigation",
     description:
-      "Ideal for AI-powered routing, mapping, and real-time navigation platforms.",
-    link: true,
+      "Build your AI-powered routing, mapping, or real-time navigation platform on a domain that owns the category.",
   },
   {
     title: "Fleet Management",
     description:
-      "Position your autonomous fleet management or logistics platform with a name that resonates.",
-    link: true,
+      "Give your autonomous fleet or logistics platform a name that commands attention and drives inbound traffic.",
   },
   {
     title: "Robotaxi Services",
     description:
-      "Brand your robotaxi or ride-hailing service with a domain built for the autonomous era.",
-    link: true,
+      "Brand your robotaxi or autonomous ride-hailing service with a domain built for the $2T self-driving market.",
   },
   {
     title: "ADAS & Safety",
     description:
-      "A strong name for advanced driver-assistance systems and autonomous safety solutions.",
-    link: true,
+      "Establish authority in advanced driver-assistance systems with a domain that signals cutting-edge AI capability.",
+  },
+  {
+    title: "Smart Mobility",
+    description:
+      "Position your connected vehicle or intelligent transport platform with a domain built for the future of movement.",
   },
 ];
 
@@ -44,53 +35,28 @@ export default function FeaturesSection() {
   return (
     <section id="features" className="border-t border-border">
       <div className="max-w-[1200px] mx-auto px-6 py-16 md:py-24">
+        <div className="mb-12 md:mb-16">
+          <h2 className="text-2xl md:text-3xl font-bold tracking-tight">
+            Your brand, delivered.
+          </h2>
+          <p className="text-text-muted mt-3 max-w-[520px] text-sm md:text-base leading-relaxed">
+            A premium .ai domain that instantly communicates trust, innovation,
+            and market leadership in autonomous technology.
+          </p>
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-border rounded-xl overflow-hidden border border-border">
           {features.map((feature) => (
             <div
               key={feature.title}
-              className={`bg-bg-card p-8 md:p-10 flex flex-col justify-between ${
-                feature.large ? "md:row-span-2" : ""
-              }`}
+              className="bg-bg-card p-8 md:p-10"
             >
-              <div>
-                <h3
-                  className={`font-bold tracking-tight leading-tight mb-3 ${
-                    feature.large
-                      ? "text-2xl md:text-3xl"
-                      : "text-lg md:text-xl"
-                  }`}
-                  style={{ whiteSpace: "pre-line" }}
-                >
-                  {feature.title}
-                </h3>
-                <p className="text-text-muted text-sm md:text-base leading-relaxed">
-                  {feature.description}
-                </p>
-              </div>
-              {feature.link && (
-                <a
-                  href={DOMAIN_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center w-10 h-10 mt-6 rounded-full border border-border-light hover:border-text-muted hover:bg-white/5 transition-all group"
-                >
-                  <svg
-                    width="16"
-                    height="16"
-                    viewBox="0 0 16 16"
-                    fill="none"
-                    className="group-hover:translate-x-0.5 transition-transform"
-                  >
-                    <path
-                      d="M3 8h10m0 0L9 4m4 4L9 12"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </a>
-              )}
+              <h3 className="text-lg md:text-xl font-bold tracking-tight leading-tight mb-3">
+                {feature.title}
+              </h3>
+              <p className="text-text-muted text-sm md:text-base leading-relaxed">
+                {feature.description}
+              </p>
             </div>
           ))}
         </div>

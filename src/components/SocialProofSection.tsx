@@ -1,9 +1,9 @@
-const DOMAIN_LINK = "https://dan.com/buy-domain/autonavigator.ai";
+const DOMAIN_LINK = "https://porkbun.com/checkout/search?q=autonavigator.ai";
 
 const metrics = [
-  { label: "Autonomous Vehicle", value: "$2T+", suffix: "market by 2030" },
-  { label: "Self-Driving AI", value: "40%", suffix: "CAGR growth rate" },
-  { label: "Premium .AI Domains", value: "3x", suffix: "value increase YoY" },
+  { label: "Autonomous Vehicle", value: "$2T+", suffix: "market projected at" },
+  { label: "Self-Driving AI", value: "40%", suffix: "growing at" },
+  { label: "Premium .AI Domains", value: "3x", suffix: "appreciating" },
 ];
 
 const tags = ["Self-Driving", "Autonomous Vehicles", "AI Navigation", "Robotaxi", "ADAS"];
@@ -31,7 +31,7 @@ export default function SocialProofSection() {
               {tags.map((tag) => (
                 <span
                   key={tag}
-                  className="inline-flex items-center h-8 px-3 text-sm rounded-full border border-border-light text-text-muted hover:text-text hover:border-text-dim transition-colors cursor-default"
+                  className="inline-flex items-center min-h-[44px] sm:min-h-0 sm:h-8 px-3 text-sm rounded-full border border-border-light text-text-muted hover:text-text hover:border-text-dim transition-colors cursor-default"
                 >
                   {tag}
                 </span>
@@ -42,10 +42,10 @@ export default function SocialProofSection() {
           {/* Right: description + CTA */}
           <div className="flex flex-col justify-center">
             <p className="text-text-muted text-base md:text-lg leading-relaxed">
-              AutoNavigator.ai is the perfect brand name for the booming
-              autonomous vehicle and AI navigation industry. A single, memorable
-              domain that positions your company at the forefront of self-driving
-              technology.
+              AutoNavigator.ai is a category-defining brand in the autonomous
+              vehicle and AI navigation space. Short, memorable, and instantly
+              credible — this domain positions your company as the leader in
+              self-driving technology from day one.
             </p>
             <div className="mt-6">
               <a

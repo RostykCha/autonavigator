@@ -1,4 +1,4 @@
-const DOMAIN_LINK = "https://dan.com/buy-domain/autonavigator.ai";
+const DOMAIN_LINK = "https://porkbun.com/checkout/search?q=autonavigator.ai";
 
 export default function CTASection() {
   return (
@@ -17,12 +17,12 @@ export default function CTASection() {
           Available Now
         </p>
         <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1]">
-          Own the name that defines
+          This domain won&apos;t be
           <br />
-          <span className="text-text-muted">autonomous navigation.</span>
+          <span className="text-text-muted">available forever.</span>
         </h2>
         <p className="text-text-muted text-base md:text-lg mt-6 max-w-[500px] mx-auto leading-relaxed">
-          Secure autonavigator.ai today through Dan.com — the trusted marketplace for premium domains.
+          AutoNavigator.ai is listed exclusively on Porkbun. Secure this premium .ai domain before someone else does.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
           <a

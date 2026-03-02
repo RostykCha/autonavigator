@@ -1,4 +1,4 @@
-const DOMAIN_LINK = "https://dan.com/buy-domain/autonavigator.ai";
+const DOMAIN_LINK = "https://porkbun.com/checkout/search?q=autonavigator.ai";
 
 export default function Footer() {
   return (
@@ -15,7 +15,7 @@ export default function Footer() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Dan.com
+            Porkbun
           </a>
         </span>
       </div>

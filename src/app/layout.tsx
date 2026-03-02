@@ -13,21 +13,29 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AutoNavigator.ai — Premium AI Domain For Sale",
+  title:
+    "AutoNavigator.ai — Premium AI Domain For Sale | Autonomous Vehicle & Navigation",
   description:
-    "AutoNavigator.ai is a premium .ai domain name available for purchase. Perfect for autonomous navigation, self-driving technology, and AI-powered routing solutions.",
+    "AutoNavigator.ai is a premium .ai domain for sale. The definitive brand for autonomous vehicles, self-driving technology, AI-powered navigation, and intelligent routing. Make an offer today.",
   keywords: [
-    "autonavigator",
-    "ai domain",
-    "autonomous navigation",
-    "self-driving",
-    "domain for sale",
-    "premium domain",
+    "autonavigator.ai",
+    "buy autonavigator.ai",
+    "premium ai domain for sale",
+    "autonomous vehicle domain",
+    "self-driving domain name",
+    "ai navigation domain",
+    "premium domain name",
+    "ai domain for sale",
+    "autonomous driving brand",
+    "robotaxi domain",
+    "ADAS domain",
+    "fleet management domain",
+    ".ai domain name",
   ],
   openGraph: {
     title: "AutoNavigator.ai — Premium AI Domain For Sale",
     description:
-      "Acquire this premium .ai domain for your autonomous navigation or self-driving venture.",
+      "Own the defining brand in autonomous navigation. AutoNavigator.ai is available now — a premium .ai domain for self-driving technology, AI routing, and intelligent mobility.",
     url: "https://autonavigator.ai",
     siteName: "AutoNavigator.ai",
     type: "website",
@@ -37,7 +45,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AutoNavigator.ai — Premium AI Domain For Sale",
     description:
-      "Acquire this premium .ai domain for your autonomous navigation or self-driving venture.",
+      "Own the defining brand in autonomous navigation. Premium .ai domain available for self-driving technology, AI routing, and intelligent mobility.",
   },
   robots: {
     index: true,
